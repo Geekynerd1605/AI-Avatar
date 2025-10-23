@@ -1,0 +1,26 @@
+# POC Demo Requirements
+# Minimal requirements for the AI Avatar POC demonstration
+
+# Core ML/AI
+torch==2.9.0
+torchvision==0.24.0
+torchaudio==2.9.0
+
+# Computer Vision
+opencv-python==4.9.0.80
+Pillow==10.3.0
+
+# Audio Processing
+librosa==0.10.1
+soundfile==0.12.1
+
+# Text-to-Speech
+TTS==0.22.0
+
+# Utilities
+numpy==1.26.4
+requests==2.31.0
+tqdm==4.66.2
+
+# Optional: For better performance
+# accelerate>=0.24.0

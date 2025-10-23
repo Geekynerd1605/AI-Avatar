@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+avatar_venv/
+poc_venv/
+venv/
+env/
+ENV/
+
+# Environment variables
+.env
+*.env
+!env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files
+poc_output/
+output/
+*.mp4
+*.wav
+*.jpg
+*.jpeg
+*.png
+!avatar.jpeg
+!background.jpeg
+
+# Model files (if large)
+*.pt
+*.pth
+*.onnx
+*.pb
+
+# Logs
+*.log
+logs/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
